@@ -1,0 +1,38 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# Environment Variables (VERY IMPORTANT)
+.env
+*.env
+.env.local
+.env.*.local
+
+# Build Output (TypeScript / Bundlers)
+dist/
+build/
+tmp/
+temp/
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS / System Files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor Settings
+.vscode/
+.idea/
+
+# Coverage / Testing
+coverage/
+
+# Misc
